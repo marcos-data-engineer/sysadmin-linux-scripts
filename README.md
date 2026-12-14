@@ -30,12 +30,12 @@ Before running any script, grant execution permissions:
 chmod +x monitoring/*.sh
 chmod +x backup/*.sh
 chmod +x network/*.sh
+```
 
-💻 Author
-Marcos Vasconcellos de Andrade
+## 💻 Author
 
-Tier 2 Technical Support Analyst & Linux Infrastructure Specialist
+**Marcos Vasconcellos de Andrade**  
+Data Engineer & Applied AI Architect | Enterprise Linux Infrastructure Specialist
 
-💼 LinkedIn: in/marcos-data-engineer
-
-🌐 Portfolio: dataengineer.net.br
+- **LinkedIn:** [linkedin.com/in/marcos-data-engineer](https://www.linkedin.com/in/marcos-data-engineer)
+- **Portfolio:** [marcos-data-engineer.github.io](https://marcos-data-engineer.github.io/dataengineer.github.io/)
